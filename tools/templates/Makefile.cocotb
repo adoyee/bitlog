@@ -1,0 +1,21 @@
+# cocotb Makefile template
+# ---------------------------------------------------------------
+# 用法:
+#   make SIM=icarus       — 用 Icarus Verilog 仿真
+#   make SIM=verilator    — 用 Verilator 仿真
+#   make clean
+# ---------------------------------------------------------------
+
+SIM      ?= icarus
+TOPLEVEL_LANG ?= verilog
+
+# 待测模块的顶层文件（可多个，空格分隔）
+VERILOG_SOURCES ?= $(PWD)/<module_name>.v
+
+# 顶层模块名
+TOPLEVEL ?= <module_name>
+
+# cocotb 测试 Python 文件（不带 .py）
+MODULE   ?= test_<module_name>
+
+include $(shell cocotb-config --makefiles)/Makefile.sim

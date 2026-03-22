@@ -1,0 +1,153 @@
+# ============================================================
+# Verilog / Digital Circuit Learning Project .gitignore
+# ============================================================
+
+# ------------------------------------------------------------
+# Simulation Outputs
+# ------------------------------------------------------------
+*.vcd          # Value Change Dump (waveform)
+*.fst          # Fast Signal Trace (GTKWave)
+*.lxt          # LXT waveform
+*.lxt2
+*.ghw          # GHDL waveform
+*.wlf          # ModelSim waveform log
+dump.vcd
+wave.vcd
+
+# Simulation work libraries (ModelSim/Questa)
+work/
+vsim.wlf
+transcript
+modelsim.ini
+
+# cocotb
+sim_build/
+results.xml
+__pycache__/
+*.pyc
+
+# ------------------------------------------------------------
+# Compiled / Build Artifacts
+# ------------------------------------------------------------
+*.o
+*.a
+*.so
+*.out
+a.out
+simv
+simv.daidir/
+csrc/
+*.log
+*.tmp
+
+# Icarus Verilog
+*.vvp
+
+# GHDL
+*.cf
+
+# ------------------------------------------------------------
+# Synthesis & Implementation Tools
+# ------------------------------------------------------------
+
+# Xilinx Vivado
+*.jou
+*.str
+vivado*.log
+vivado*.jou
+.Xil/
+vivado_pid*.str
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.srcs/constrs_1/
+*.bit
+*.bin
+*.mcs
+
+# Intel/Altera Quartus
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+*.qws
+*.done
+*.rpt
+*.summary
+*.pin
+*.sof
+*.pof
+*.rbf
+*.jic
+*.smsg
+*.qpf.bak
+simulation/
+
+# Synopsys VCS
+*.csrc/
+inter.vpd
+*.daidir/
+ucli.key
+
+# Cadence
+*.shm/
+irun.log
+ncelab.log
+ncvlog.log
+waves.shm/
+INCA_libs/
+
+# Yosys / Open-source synthesis
+*.blif
+*.edif
+*.json
+synth_output/
+
+# ------------------------------------------------------------
+# Linting & Formal Verification
+# ------------------------------------------------------------
+*.sby
+# SymbiYosys work dirs (keep .sby source, ignore outputs)
+*_bmc/
+*_prove/
+*_cover/
+
+# ------------------------------------------------------------
+# Notes & Documentation Build Artifacts
+# ------------------------------------------------------------
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.out
+*.pdf
+# (remove *.pdf above if you want to track compiled PDFs)
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------
+# Editors & IDEs
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ------------------------------------------------------------
+# OS & Misc
+# ------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+.env
